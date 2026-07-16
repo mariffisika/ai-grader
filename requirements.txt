@@ -1,0 +1,5 @@
+flask
+gunicorn
+openai
+python-dotenv
+psycopg2-binary
